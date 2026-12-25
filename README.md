@@ -52,6 +52,7 @@ This list is a curated collection of the best recitation and learning tools out 
 | Tool | Description | Tech Stack | Access / License |
 |------|-------------|------------|------------------|
 | [GalReview (千知万理)](https://github.com/OpenRecite/GalReview) | Web-based platform that transforms lecture notes and exercises into a visual novel-style review experience. Features knowledge graphs, SM-2 scheduling, 5 question types, and story-driven learning with three unique characters. | Microservices (backend, frontend, gateway), Docker | [AGPL-3.0-only] |
+| [ModernBlog](https://github.com/XJTLUmedia/Modernblog) | Generates practice questions from an open article in the browser. Readers can check the original paragraph and revisit missed questions on a local FSRS schedule. | TypeScript, Lit, ts-fsrs | [MIT](https://github.com/XJTLUmedia/Modernblog/blob/master/LICENSE) |
 
 ---
 
